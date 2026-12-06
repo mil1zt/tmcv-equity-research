@@ -89,6 +89,3 @@ Primary sources first — audited annual reports, exchange filings and results �
 
 ## Disclaimer
 This is an independent educational project prepared from publicly available information. It is not issued by a SEBI-registered research analyst, is not investment advice, and is not an offer or solicitation to buy or sell any security. Information is believed reliable but is not guaranteed.
-
-## License
-Content is shared under [CC BY-NC 4.0] — free to use and adapt for non-commercial purposes with attribution.
